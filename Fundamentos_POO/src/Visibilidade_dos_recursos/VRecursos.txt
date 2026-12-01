@@ -1,0 +1,32 @@
+﻿modificadores:Usamos 3 palavras reservadas e o modo default (sem palavra reservada) para definir os 4 níveis de visibilidade de atributos, métodos e classes — do mais aberto ao
+ mais restrito — nos arquivos do projeto.
+
+
+//---//---//---//---//---//
+
+ modificador public- quando a classe, metodo e atributo e definido como public, qualquer outra classe em qualquer outro pacote pode acessar tais recursos--(nem tudo precisa ser visto por todos)
+
+modificado default- fortemente associdado a organizações das classes por pacote, algumas implementações nao precisam
+estar disponiveis para todo o projeto, e este modificador de acesso restringe a visibilidade por pacotes
+
+dentro do pacote lanchonete criaremos dois subpacotes para representar a divisao do estabelcemineto
+
+lanchonet atendimento cozinha- pacote que contarm classes da parte zonha da lanchonete e atendimaentos
+
+lanchonete area cliente- pacote que conte classes relacionadas ao cliente
+
+
+//---//---//---//---//---//
+
+modificado private-  depois de reestruturar nosso estabelecimento (projeto), onde, temos as divisões (pacotes) espaço do cliente e atendimetno, chegou a hora de uma relfexao sobre visibilidade ou modificadores de acesso.
+
+conhecemos as ações disponiveis nas calasses cozinheiro, almoxarife, atendente e cliente, mesmo com a organização da visbilidade por pacote, será se realmente estas classes rpecisam ser tão explicitas?
+
+sera se o cozinheiro precisa saber que/como o almoxarife controle as entradas e saidas?
+
+que o cluente precisa saber como o atendente recebe o pedido para servir sua mesa?
+
+que o atendente precsisa saber que antes de pagar o cliente consulta o saldo no app?
+
+diante desses questionamentos e que nossas classes precisam continuar mantesndo suas ações (metodos) mas nem todas precisam ser vistas por ninguem
+
