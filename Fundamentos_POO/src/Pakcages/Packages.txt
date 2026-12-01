@@ -1,0 +1,40 @@
+﻿nomenclaturas: da empresa powesoft por exemplo
+
+comercial: com.powersoft
+governamental: gov.powersoft
+codigo aberto: org.powersoft
+
+da pra organizar ainda mais fazendo uma estrutura de pacotes ou subestruturas
+
+model: classes que representam a camada e modelo da aplicação: cliente, pedido, notafiscal, usuario
+
+repositroy: classes ou interfaces que possuem a finalidade de interagir copm tabelas no banco de daods: clienteRepository
+
+service: classes que contem regras de negocio do sistema: clientservice possui o metdodo de valida o cpf do cliente cadastrado
+
+controller: classes que possuem a finalidade de disponibilizar os nossos recursoso da aplicação para outras aplicações via padrao http
+
+view: classes que possuem alguma interação com a interface grafica acessada pelo usuario
+
+util: pacote que contem classes utilitarias do sistema: formatadorNuemroUtil, ValidadorUtil.
+
+
+caracteristica identificação:
+a classe passa a ter 2 identificações. O nome simples (Proprio nome) e agora o nome qualificado (endereçametno do pacote +nome), ex: considere a classe usuario que esta endereçada no pacote
+com.controle.acesso.model, o nome qualificado dessa classe é
+com.controle.acesso.model.usuario
+
+package versus import
+
+a localização de uma classe e definida pela palavra reservada package, logo, uma classe so conte uma definição de package no arquvio, sempre na primeira linha do codigo. para a utilização de uma classe existente em outros pacotes necessitamos realizar a importação das mesmas, segundo a recomendação abaixo.
+
+package
+
+import...
+import...
+
+public class MinhaClassea{
+}
+
+exemplo de como importar uma classe de outro pacote
+import Pakcages.com.mastersoft.clinical.model.exame;

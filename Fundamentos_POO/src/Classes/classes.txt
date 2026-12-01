@@ -1,0 +1,33 @@
+﻿Tudo no nosso projeto e baseado em classes
+
+as classes exitentes em nossos projetos serão compostas por:
+
+classe (class): A estrutura e ou representação que direciona a criação dos objetos de mesmo tipo.
+
+identificado (identity):propositos existencial aos objetos que serao criados
+
+caracteristicas(states): tambem conhecidos como *atributos* ou *prorpiedades*, é toda informação que representa o estado
+do objeto
+
+instanciar (new): é o ato de criar um objeto a partir de estrutura definida em uma classe.
+
+
+as classes são classificadas como:
+
+modelo (model): classes que representam estruturas de dominio de aplicação, exemplo: cliente, Pedido, Nota Fiscal e etc..
+
+serviço (service): classes que contem regras de negocio e validaçãoa de nosso sistema
+
+repositorio(repository): classes que contem uma integração com o banco de dados
+
+controle(controller): classes que posuem a finaldiade de disponibilizar alguma comunicação externa a nossa aplicação, tipo http web ou web services.
+
+utilitaria (util): classes que contem recursos comuns a toda nossa aplicação
+
+
+
+Atores/Participantes/atributosEX: Empresa, Veiculo, cliente, nota fiscal, colaborador, peca(peça)
+Serviços/AçõesEX: VeiculosSevice, CLienteService,OficinaService,NotaFiscalService
+Repostirios/Registro/Dados/InformaçõesEx: VeiculoRepository, ClienteRepository,PecaRepository
+Ferramentas/UtilidadesEX: FormatadorUtil,ValidadorUtil,Calculadora,Chave Inglesa
+
