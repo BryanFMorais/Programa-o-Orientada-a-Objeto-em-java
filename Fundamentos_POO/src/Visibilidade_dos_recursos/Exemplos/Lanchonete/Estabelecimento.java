@@ -1,4 +1,4 @@
-﻿package Visibilidade_dos_recursos.Exemplos.Lanchonete;
+package Visibilidade_dos_recursos.Exemplos.Lanchonete;
 
 import Visibilidade_dos_recursos.Exemplos.Lanchonete.Area.Cliente.Cliente;
 import Visibilidade_dos_recursos.Exemplos.Lanchonete.atendimento.Atendente;

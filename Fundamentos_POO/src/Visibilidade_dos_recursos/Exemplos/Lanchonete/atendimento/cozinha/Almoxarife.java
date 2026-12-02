@@ -1,4 +1,4 @@
-﻿package Visibilidade_dos_recursos.Exemplos.Lanchonete.atendimento.cozinha;
+package Visibilidade_dos_recursos.Exemplos.Lanchonete.atendimento.cozinha;
 
 public class Almoxarife {
 

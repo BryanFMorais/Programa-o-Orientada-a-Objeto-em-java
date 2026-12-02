@@ -1,4 +1,4 @@
-﻿package Visibilidade_dos_recursos.Exemplos.Lanchonete.Area.Cliente;
+package Visibilidade_dos_recursos.Exemplos.Lanchonete.Area.Cliente;
 
 public class Cliente {
 

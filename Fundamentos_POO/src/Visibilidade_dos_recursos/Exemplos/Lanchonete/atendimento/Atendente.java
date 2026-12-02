@@ -1,4 +1,4 @@
-﻿package Visibilidade_dos_recursos.Exemplos.Lanchonete.atendimento;
+package Visibilidade_dos_recursos.Exemplos.Lanchonete.atendimento;
 
 public class Atendente {
 

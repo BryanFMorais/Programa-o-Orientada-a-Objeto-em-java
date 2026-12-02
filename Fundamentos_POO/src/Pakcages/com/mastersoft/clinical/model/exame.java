@@ -1,4 +1,4 @@
-﻿package Pakcages.com.mastersoft.clinical.model;
+package Pakcages.com.mastersoft.clinical.model;
 
 public class exame {
 
