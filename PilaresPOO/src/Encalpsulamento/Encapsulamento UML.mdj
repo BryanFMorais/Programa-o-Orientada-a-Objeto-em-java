@@ -1,0 +1,399 @@
+{
+	"_type": "Project",
+	"_id": "AAAAAAFF+h6SjaM2Hec=",
+	"name": "Untitled",
+	"ownedElements": [
+		{
+			"_type": "UMLModel",
+			"_id": "AAAAAAFF+qBWK6M3Z8Y=",
+			"_parent": {
+				"$ref": "AAAAAAFF+h6SjaM2Hec="
+			},
+			"name": "Model",
+			"ownedElements": [
+				{
+					"_type": "UMLClassDiagram",
+					"_id": "AAAAAAFF+qBtyKM79qY=",
+					"_parent": {
+						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
+					},
+					"name": "Main",
+					"defaultDiagram": true,
+					"ownedViews": [
+						{
+							"_type": "UMLClassView",
+							"_id": "AAAAAAGiPAOLOVioqfw=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "AAAAAAGiPAOLOFimHow="
+							},
+							"subViews": [
+								{
+									"_type": "UMLNameCompartmentView",
+									"_id": "AAAAAAGiPAOLOlip2fA=",
+									"_parent": {
+										"$ref": "AAAAAAGiPAOLOVioqfw="
+									},
+									"model": {
+										"$ref": "AAAAAAGiPAOLOFimHow="
+									},
+									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiPAOLOliqG8g=",
+											"_parent": {
+												"$ref": "AAAAAAGiPAOLOlip2fA="
+											},
+											"visible": false,
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"height": 13
+										},
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiPAOLOlirvsk=",
+											"_parent": {
+												"$ref": "AAAAAAGiPAOLOlip2fA="
+											},
+											"font": "Arial;13;1",
+											"parentStyle": true,
+											"left": 437,
+											"top": 279,
+											"width": 197.87255859375,
+											"height": 13,
+											"text": "MSNMensenger"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiPAOLOlispVw=",
+											"_parent": {
+												"$ref": "AAAAAAGiPAOLOlip2fA="
+											},
+											"visible": false,
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"width": 73.67724609375,
+											"height": 13,
+											"text": "(from Model)"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiPAOLOlitjq4=",
+											"_parent": {
+												"$ref": "AAAAAAGiPAOLOlip2fA="
+											},
+											"visible": false,
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"height": 13,
+											"horizontalAlignment": 1
+										}
+									],
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 432,
+									"top": 272,
+									"width": 207.87255859375,
+									"height": 25,
+									"stereotypeLabel": {
+										"$ref": "AAAAAAGiPAOLOliqG8g="
+									},
+									"nameLabel": {
+										"$ref": "AAAAAAGiPAOLOlirvsk="
+									},
+									"namespaceLabel": {
+										"$ref": "AAAAAAGiPAOLOlispVw="
+									},
+									"propertyLabel": {
+										"$ref": "AAAAAAGiPAOLOlitjq4="
+									}
+								},
+								{
+									"_type": "UMLAttributeCompartmentView",
+									"_id": "AAAAAAGiPAOLOliu7mw=",
+									"_parent": {
+										"$ref": "AAAAAAGiPAOLOVioqfw="
+									},
+									"model": {
+										"$ref": "AAAAAAGiPAOLOFimHow="
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 432,
+									"top": 297,
+									"width": 207.87255859375,
+									"height": 10
+								},
+								{
+									"_type": "UMLOperationCompartmentView",
+									"_id": "AAAAAAGiPAOLOlivEeo=",
+									"_parent": {
+										"$ref": "AAAAAAGiPAOLOVioqfw="
+									},
+									"model": {
+										"$ref": "AAAAAAGiPAOLOFimHow="
+									},
+									"subViews": [
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGiPAPnhFjPIG4=",
+											"_parent": {
+												"$ref": "AAAAAAGiPAOLOlivEeo="
+											},
+											"model": {
+												"$ref": "AAAAAAGiPAPneFjMEVs="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 437,
+											"top": 312,
+											"width": 197.87255859375,
+											"height": 13,
+											"text": "+enviarMensagem(): void",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGiPARMTVjY5uU=",
+											"_parent": {
+												"$ref": "AAAAAAGiPAOLOlivEeo="
+											},
+											"model": {
+												"$ref": "AAAAAAGiPARMRFjVEe4="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 437,
+											"top": 327,
+											"width": 197.87255859375,
+											"height": 13,
+											"text": "+receberMensagem(): void",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGiPARjx1jeGI0=",
+											"_parent": {
+												"$ref": "AAAAAAGiPAOLOlivEeo="
+											},
+											"model": {
+												"$ref": "AAAAAAGiPARjx1jba9Q="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 437,
+											"top": 342,
+											"width": 197.87255859375,
+											"height": 13,
+											"text": "-validarConcetadoInternet(): void",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGiPARuDljk268=",
+											"_parent": {
+												"$ref": "AAAAAAGiPAOLOlivEeo="
+											},
+											"model": {
+												"$ref": "AAAAAAGiPARuDljhH1c="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 437,
+											"top": 357,
+											"width": 197.87255859375,
+											"height": 13,
+											"text": "-salvarHistoricoMensagem(): void",
+											"horizontalAlignment": 0
+										}
+									],
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 432,
+									"top": 307,
+									"width": 207.87255859375,
+									"height": 68
+								},
+								{
+									"_type": "UMLReceptionCompartmentView",
+									"_id": "AAAAAAGiPAOLOliwP9o=",
+									"_parent": {
+										"$ref": "AAAAAAGiPAOLOVioqfw="
+									},
+									"model": {
+										"$ref": "AAAAAAGiPAOLOFimHow="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"width": 10,
+									"height": 10
+								},
+								{
+									"_type": "UMLTemplateParameterCompartmentView",
+									"_id": "AAAAAAGiPAOLOlix37o=",
+									"_parent": {
+										"$ref": "AAAAAAGiPAOLOVioqfw="
+									},
+									"model": {
+										"$ref": "AAAAAAGiPAOLOFimHow="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"width": 10,
+									"height": 10
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"containerChangeable": true,
+							"left": 432,
+							"top": 272,
+							"width": 206.87255859375,
+							"height": 103,
+							"nameCompartment": {
+								"$ref": "AAAAAAGiPAOLOlip2fA="
+							},
+							"attributeCompartment": {
+								"$ref": "AAAAAAGiPAOLOliu7mw="
+							},
+							"operationCompartment": {
+								"$ref": "AAAAAAGiPAOLOlivEeo="
+							},
+							"receptionCompartment": {
+								"$ref": "AAAAAAGiPAOLOliwP9o="
+							},
+							"templateParameterCompartment": {
+								"$ref": "AAAAAAGiPAOLOlix37o="
+							}
+						}
+					]
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "AAAAAAGiPAOLOFimHow=",
+					"_parent": {
+						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
+					},
+					"name": "MSNMensenger",
+					"operations": [
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGiPAPneFjMEVs=",
+							"_parent": {
+								"$ref": "AAAAAAGiPAOLOFimHow="
+							},
+							"name": "enviarMensagem",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGiPAQjmFjThG0=",
+									"_parent": {
+										"$ref": "AAAAAAGiPAPneFjMEVs="
+									},
+									"type": "void",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGiPARMRFjVEe4=",
+							"_parent": {
+								"$ref": "AAAAAAGiPAOLOFimHow="
+							},
+							"name": "receberMensagem",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGiPASjmVjoiUE=",
+									"_parent": {
+										"$ref": "AAAAAAGiPARMRFjVEe4="
+									},
+									"type": "void",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGiPARjx1jba9Q=",
+							"_parent": {
+								"$ref": "AAAAAAGiPAOLOFimHow="
+							},
+							"name": "validarConcetadoInternet",
+							"visibility": "private",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGiPATrtFjrNjg=",
+									"_parent": {
+										"$ref": "AAAAAAGiPARjx1jba9Q="
+									},
+									"type": "void",
+									"direction": "return"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGiPARuDljhH1c=",
+							"_parent": {
+								"$ref": "AAAAAAGiPAOLOFimHow="
+							},
+							"name": "salvarHistoricoMensagem",
+							"visibility": "private",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGiPAU2G1juCT4=",
+									"_parent": {
+										"$ref": "AAAAAAGiPARuDljhH1c="
+									},
+									"type": "void",
+									"direction": "return"
+								}
+							]
+						}
+					]
+				},
+				{
+					"_type": "UMLSignal",
+					"_id": "AAAAAAGiPAZdKlj2kH0=",
+					"_parent": {
+						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
+					},
+					"name": "Signal1"
+				},
+				{
+					"_type": "UMLSignal",
+					"_id": "AAAAAAGiPAZhPFkacUM=",
+					"_parent": {
+						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
+					},
+					"name": "Signal2"
+				},
+				{
+					"_type": "UMLSignal",
+					"_id": "AAAAAAGiPAZn4lk+gXY=",
+					"_parent": {
+						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
+					},
+					"name": "Signal3"
+				},
+				{
+					"_type": "UMLSignal",
+					"_id": "AAAAAAGiPAZvXFliFqI=",
+					"_parent": {
+						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
+					},
+					"name": "Signal4"
+				}
+			]
+		}
+	],
+	"documentVersion": 8
+}
