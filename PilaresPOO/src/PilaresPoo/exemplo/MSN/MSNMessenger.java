@@ -12,6 +12,8 @@ public class MSNMessenger {
     }
     private void salvarHistoricoMensagem(){
         System.out.println("salvando historico de mensagem");
+
     }
 
 }
+
