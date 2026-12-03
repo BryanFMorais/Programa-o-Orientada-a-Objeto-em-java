@@ -1,0 +1,15 @@
+package Abstração.Exemplos;
+
+class Telegram extends ServicoDeMensagemInstantanea {
+
+    @Override
+    public void enviarMensagem(){
+        System.out.println("enviando pelo telegram");
+    }
+
+    @Override
+    public void receberMensagem() {
+        System.out.println("recebendo pelo telegram");
+
+    }
+}
